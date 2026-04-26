@@ -1,0 +1,38 @@
+{
+  "/version": {
+    "url": "https://api.stickerbox.com/version",
+    "head_status": 200,
+    "head_content_type": "application/json",
+    "head_content_length": null,
+    "get_status": 200,
+    "get_content_type": "application/json",
+    "get_first_bytes_hex": "7b226c61746573745f76657273696f6e223a22302e302e3239222c2276657273696f6e5f656e7669726f6e6d656e74223a2270726f64756374696f6e222c2273746f726167655f76657273696f6e223a223130227d",
+    "get_looks_like": "JSON (likely)",
+    "redirected_to": null,
+    "error": null
+  },
+  "/firmware/latest": {
+    "url": "https://api.stickerbox.com/firmware/latest",
+    "head_status": 405,
+    "head_content_type": "application/json",
+    "head_content_length": "31",
+    "get_status": 206,
+    "get_content_type": "application/octet-stream",
+    "get_first_bytes_hex": "e906023f68543740ee0000000900000000630000000000012000153cb47c07003254cdab000000000000000000000000302e302e32390000000000000000000000000000000000000000000000000000737469636b6572626f782d6669726d776172650000000000000000000000000031353a34383a303900000000000000004d61722031362032303236000000000076352e342e3200000000000000000000000000000000000000000000000000002a27265077bde4a0a0cfddb9e86016932fb41b66ec1d670a0fc41257629cf7500000c7001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "get_looks_like": "ESP32 firmware image (magic 0xE9)",
+    "redirected_to": null,
+    "error": null
+  },
+  "/firmware/storage.bin": {
+    "url": "https://api.stickerbox.com/firmware/storage.bin",
+    "head_status": 200,
+    "head_content_type": "application/octet-stream",
+    "head_content_length": "1310720",
+    "get_status": 206,
+    "get_content_type": "application/octet-stream",
+    "get_first_bytes_hex": "3e000000f00ffff76c6974746c6566732fe0001001000200001000004001000040000000ffffff7ffe0300002000400f6c6f6164696e675f636c6f75645f72696768742e706e67200001d189504e470d0a1a0a0000000d494844520000005c0000003c0806000000eb1bdd02000000097048597300000b1300000b1301009a9c18000000017352474200aece1ce90000000467414d410000b18f0bfc61050000015b494441547801eddb416a02411085e19ec4a3243748f6b94b08e4488190bb64af37d0a328ead6162c8ae9f97b46ff6f27082d8fe23514f65060c7b3ccf787b372479e8a50060e3370d8e4fd98edecc8d23bdd09871938ccc0618bebf0acb9",
+    "get_looks_like": "unknown binary",
+    "redirected_to": null,
+    "error": null
+  }
+}
